@@ -1,0 +1,183 @@
+SITE MAP - User Service Platform
+
+
+NAVIGATION STRUCTURE:
+
+
+ServiceHub (Main)
+│
+├── Home (INDEX.HTML)
+│   ├── Hero Section: Introduction
+│   ├── Service Overview Cards (3 categories)
+│   │   ├─ Information Access
+│   │   ├─ Service Requests
+│   │   └─ User Support
+│   └── Navigation Links to Services & Contact
+│
+├── Services (services.html)
+│   ├── Service Description
+│   ├── Service Offering Cards (3 categories)
+│   │   ├─ Information Access: Find details quickly
+│   │   ├─ Service Requests: Submit & track easily
+│   │   └─ User Support: Get responsive help
+│   └── Navigation Links to Home & Contact
+│
+└── Contact (contact.html)
+    ├── Contact Information
+    │   ├─ Email: support@servicehub.com
+    │   ├─ Phone: +1 234 567 890
+    │   └─ Hours: Mon-Fri, 8am-6pm
+    ├── Contact Form
+    └── Navigation Links to Home & Services
+
+
+CONTENT RELATIONSHIPS:
+
+
+Main Theme: User-Centered Service Platform
+
+Primary Service Categories (consistent across all pages):
+  1. Information Access - Users find details quickly through clear interface
+  2. Service Requests - Users submit requests and track status
+  3. User Support - Users receive responsive help from support team
+
+Page Interactions:
+  • Home Page: Landing point, introduces services with call-to-action
+  • Services Page: Detailed view of each service offering
+  • Contact Page: User engagement point for inquiries and submissions
+
+Navigation Flow:
+  Home ←→ Services ←→ Contact
+  └─────────────────────┘ (All pages link to each other)
+
+
+VISUAL HIERARCHY:
+
+
+                    ServiceHub Portal
+                          │
+         ┌────────────────┼────────────────┐
+         │                │                │
+      Home             Services           Contact
+    (Entry)          (Details)          (Engagement)
+         │                │                │
+         └────────────────┼────────────────┘
+         
+         All pages connected via navigation
+
+
+WIREFRAME - HOME PAGE (INDEX.HTML)
+
+
+┌─────────────────────────────────────────────────┐
+│                   HEADER                         │
+│  ServiceHub     [Home] [Services] [Contact]     │
+├─────────────────────────────────────────────────┤
+│                                                   │
+│                   HERO SECTION                   │
+│  ┌──────────────────────────┐  ┌──────────────┐│
+│  │ User-Centered Service    │  │ What you can ││
+│  │ Platform                 │  │ access:      ││
+│  │                          │  │              ││
+│  │ Simple access to info,   │  │ • Information││
+│  │ service requests, and    │  │   Access     ││
+│  │ support.                 │  │ • Service    ││
+│  │                          │  │   Requests   ││
+│  │ [Explore] [Get Touch]    │  │ • User       ││
+│  │                          │  │   Support    ││
+│  └──────────────────────────┘  └──────────────┘│
+│                                                   │
+├─────────────────────────────────────────────────┤
+│           CONTENT SECTION                        │
+│  Why clients choose us                          │
+│                                                   │
+│  ┌──────────────┐  ┌──────────────┐  ┌────────┐│
+│  │Information   │  │Service       │  │User    ││
+│  │Access        │  │Requests      │  │Support ││
+│  │              │  │              │  │        ││
+│  │Find details  │  │Submit easily │  │Get     ││
+│  │quickly...    │  │and track...  │  │help... ││
+│  └──────────────┘  └──────────────┘  └────────┘│
+│                                                   │
+├─────────────────────────────────────────────────┤
+│                   FOOTER                         │
+│     © 2026 ServiceHub. All rights reserved.     │
+└─────────────────────────────────────────────────┘
+
+
+WIREFRAME - SERVICES PAGE (services.html)
+
+
+┌─────────────────────────────────────────────────┐
+│                   HEADER                         │
+│  ServiceHub     [Home] [Services] [Contact]     │
+├─────────────────────────────────────────────────┤
+│                                                   │
+│              PAGE INTRO SECTION                  │
+│  ┌──────────────────────────────────────────┐  │
+│  │ OUR SERVICES                             │  │
+│  │                                          │  │
+│  │ Flexible support for information access, │  │
+│  │ requests, and assistance.                │  │
+│  │                                          │  │
+│  │ Our platform is designed to help users  │  │
+│  │ find information, submit requests, and  │  │
+│  │ receive reliable support with ease.     │  │
+│  └──────────────────────────────────────────┘  │
+│                                                   │
+├─────────────────────────────────────────────────┤
+│           SERVICES GRID SECTION                  │
+│                                                   │
+│  ┌──────────────────┐  ┌──────────────────┐    │
+│  │ Information      │  │ Service Requests │    │
+│  │ Access           │  │                  │    │
+│  │                  │  │ Submit requests  │    │
+│  │ Quickly reach    │  │ for support or   │    │
+│  │ info you need    │  │ assistance in a  │    │
+│  │ through friendly │  │ simple and       │    │
+│  │ experience.      │  │ organized way.   │    │
+│  └──────────────────┘  └──────────────────┘    │
+│                                                   │
+│  ┌──────────────────┐                          │
+│  │ User Support     │                          │
+│  │                  │                          │
+│  │ Get help from    │                          │
+│  │ our team when    │                          │
+│  │ you need         │                          │
+│  │ guidance or      │                          │
+│  │ follow-up help.  │                          │
+│  └──────────────────┘                          │
+│                                                   │
+├─────────────────────────────────────────────────┤
+│                   FOOTER                         │
+│     © 2026 ServiceHub. All rights reserved.     │
+└─────────────────────────────────────────────────┘
+
+
+WIREFRAME COMPONENTS EXPLAINED:
+
+HOME PAGE:
+  Header:
+    - Logo/Brand: ServiceHub
+    - Navigation: Home (active), Services, Contact
+  
+  Hero Section:
+    - Left Column: Main heading, tagline, CTA buttons
+    - Right Column: Benefits panel (bulleted list)
+  
+  Content Section:
+    - Section heading with eyebrow text
+    - 3-column card grid showcasing services
+
+SERVICES PAGE:
+  Header:
+    - Same navigation structure as home
+  
+  Page Intro Section:
+    - Eyebrow text and main heading
+    - Description of service platform
+  
+  Services Grid:
+    - 3-column card layout
+    - Each card describes one service offering
+    - Responsive grid (auto-fit)

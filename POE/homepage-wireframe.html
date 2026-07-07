@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Homepage Wireframe</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      color: #333;
+    }
+    .wireframe {
+      width: min(1100px, 95%);
+      margin: 2rem auto;
+    }
+    .box {
+      background: #ffffff;
+      border: 2px dashed #bbb;
+      padding: 1.5rem;
+      margin-bottom: 1.2rem;
+      border-radius: 10px;
+    }
+    .box h2 {
+      margin-top: 0;
+      color: #1d4ed8;
+    }
+    .row {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 1rem;
+    }
+    .row .box {
+      margin-bottom: 0;
+    }
+    .nav-items {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+      margin-top: 0.8rem;
+    }
+    .nav-item {
+      padding: 0.4rem 0.75rem;
+      border: 1px dashed #999;
+      border-radius: 8px;
+      background: #eef2ff;
+    }
+    .small-box {
+      min-height: 120px;
+    }
+    .full-width {
+      width: 100%;
+    }
+    .label {
+      color: #555;
+      margin-top: 0.75rem;
+      font-size: 0.95rem;
+    }
+    @media (max-width: 768px) {
+      .row {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="wireframe">
+    <div class="box">
+      <h2>Header</h2>
+      <p class="label">Logo / Brand name | Main navigation | Optional action button</p>
+      <div class="nav-items">
+        <span class="nav-item">Home</span>
+        <span class="nav-item">Services</span>
+        <span class="nav-item">Contact</span>
+      </div>
+    </div>
+
+    <div class="box row">
+      <div>
+        <h2>Main Hero</h2>
+        <p class="label">Headline | Supporting text | Primary call-to-action button</p>
+      </div>
+      <div>
+        <div class="box small-box">
+          <h2>Visual or feature panel</h2>
+          <p class="label">Callout box for key benefits or quick links</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="box">
+      <h2>Key Benefits or Features</h2>
+      <p class="label">Three or four cards showing core service advantages</p>
+    </div>
+
+    <div class="box row">
+      <div class="box small-box">
+        <h2>Section 1</h2>
+        <p class="label">Service overview / featured service</p>
+      </div>
+      <div class="box small-box">
+        <h2>Section 2</h2>
+        <p class="label">Secondary message / testimonial or support info</p>
+      </div>
+    </div>
+
+    <div class="box">
+      <h2>Footer</h2>
+      <p class="label">Copyright | Footer links | Contact details</p>
+    </div>
+  </div>
+</body>
+</html>
